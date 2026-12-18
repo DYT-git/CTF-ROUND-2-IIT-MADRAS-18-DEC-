@@ -1,6 +1,10 @@
 # Shaastra CTF Prelims Round 2 — Final Writeup, Tools & Scripts
 
-This repository stores the reusable CTF utilities, deterministic solve scripts, problem descriptions, and writeups for **Shaastra CTF Prelims Round 2** (credentials, team tokens, `.venv/`, and local `CHATBOT_BUNDLE.txt` files are excluded).
+- **Team:** `D-CRYPT`
+- **Event:** Shaastra CTF Prelims Round 2
+- **PDF Writeup:** [D-CRYPT_Shaastra_Round2_Writeup.pdf](D-CRYPT_Shaastra_Round2_Writeup.pdf)
+
+This repository stores the reusable CTF utilities, deterministic solve scripts, problem descriptions, and writeups for **Team D-CRYPT** in **Shaastra CTF Prelims Round 2** (credentials, team tokens, `.venv/`, and local `CHATBOT_BUNDLE.txt` files are excluded).
 
 ## Solved Challenges Summary (11 Solved)
 

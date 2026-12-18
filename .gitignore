@@ -23,6 +23,7 @@ CHATBOT_BUNDLE.txt
 *.gif
 *.webp
 *.pdf
+!D-CRYPT_Shaastra_Round2_Writeup.pdf
 *.pcap
 *.pcapng
 *.img
