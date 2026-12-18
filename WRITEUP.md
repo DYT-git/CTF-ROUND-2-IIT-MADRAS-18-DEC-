@@ -4,7 +4,7 @@
 - **Event:** Shaastra CTF Prelims Round 2
 - **PDF Writeup:** [D-CRYPT_Shaastra_Round2_Writeup.pdf](D-CRYPT_Shaastra_Round2_Writeup.pdf)
 
-This repository stores the reusable CTF utilities, deterministic solve scripts, problem descriptions, and writeups for **Team D-CRYPT** in **Shaastra CTF Prelims Round 2** (credentials, team tokens, `.venv/`, and local `CHATBOT_BUNDLE.txt` files are excluded).
+This repository contains the challenge statements (`PROBLEM.md`), deterministic solve scripts (`solve.py`), writeups (`WRITEUP.md`), and reusable utilities (`scripts/`) for **Team D-CRYPT** in **Shaastra CTF Prelims Round 2**. Raw attachments, binaries, credentials, team tokens, and local scratch files are excluded via [.gitignore](.gitignore).
 
 ## Solved Challenges Summary (11 Solved)
 
@@ -23,8 +23,11 @@ This repository stores the reusable CTF utilities, deterministic solve scripts, 
 | `web` | Laggy Tetris | 500 | Solved & Verified | `Shaastra{n3v3r_g0nn4_g1v3_y0u_4n_I_p13c3}` | [WRITEUP.md](web/laggy_tetris/WRITEUP.md) | [solve.py](web/laggy_tetris/solve.py) |
 
 ### Open / Remaining Challenges
-- `osint/every_clue_counts` — `Shaastra{NICOLLET_MALL}`, `Shaastra{NORA_PLAZA}`, `Shaastra{TARGET_PLAZA_SOUTH}`, `Shaastra{TARGET_PLAZA}` rejected; see [notes](osint/every_clue_counts/WRITEUP.md).
-- `web/aetherion_dynamics`, `misc/bananino`, `pwn/error_404`, `pwn/dynasty` — problem descriptions and `CHATBOT_BUNDLE.txt` files prepared in their category folders.
+- `osint/every_clue_counts` — [PROBLEM.md](osint/every_clue_counts/PROBLEM.md) · [notes](osint/every_clue_counts/WRITEUP.md)
+- `web/aetherion_dynamics` — [PROBLEM.md](web/aetherion_dynamics/PROBLEM.md)
+- `misc/bananino` — [PROBLEM.md](misc/bananino/PROBLEM.md)
+- `pwn/error_404` — [PROBLEM.md](pwn/error_404/PROBLEM.md)
+- `pwn/dynasty` — [PROBLEM.md](pwn/dynasty/PROBLEM.md)
 
 ---
 
@@ -33,7 +36,7 @@ This repository stores the reusable CTF utilities, deterministic solve scripts, 
 ### Tools
 - **Python 3 (`.venv`)** — `pycryptodome`, `z3-solver`, `requests`, `pwntools`
 - **PowerShell `curl.exe` & Browser DevTools** — HTTP probing, headers (`Server`, `Set-Cookie`), `localStorage` inspection (`nf_tok`, `nf_vault`)
-- **WSL (`bash`, `debugfs`, `ffuf`)** — ext filesystem extraction (`scan_mania`), directory fuzzing (`common.txt`)
+- **WSL (`bash`, `debugfs`, `ffuf`)** — ext filesystem extraction (`scan_mania`), directory fuzzing
 - **`git`** — multi-branch history & PR patch forensics (`git_world`, `judgment_day`)
 
 ### Technique Matrix
@@ -53,24 +56,16 @@ This repository stores the reusable CTF utilities, deterministic solve scripts, 
 
 ---
 
-## Reusable Workspace Tools (`scripts/`)
+## Reusable Workspace Tools (`scripts/` & `CHEATSHEET.md`)
 
-| Script | Purpose |
+| File | Purpose |
 |---|---|
 | [scripts/ctf_helpers.py](scripts/ctf_helpers.py) | Common helpers for flag regex search, string extraction, XOR, Caesar/ROT13, Base64/32/Hex decoding, RSA math, and hashing. |
-| [scripts/pack_challenge_txt.py](scripts/pack_challenge_txt.py) | Packs any challenge folder (`PROBLEM.md` + `attachments/`) into a single fixed-format `CHATBOT_BUNDLE.txt` (`FORMAT v1`) for chatbots. |
+| [scripts/pack_challenge_txt.py](scripts/pack_challenge_txt.py) | Packs a local challenge folder (`PROBLEM.md` + `attachments/`) into a single `.txt` file. |
 | [scripts/kctf_pow.py](scripts/kctf_pow.py) | Standard Google kCTF Proof-of-Work solver utility. |
-
-## Environment & Workflow Docs
-- [AI_INSTRUCTIONS.md](AI_INSTRUCTIONS.md) — Workspace accuracy, bundling, writeup, and GitHub check-before-push rules.
-- [CHEATSHEET.md](CHEATSHEET.md) — Quick reference playbooks by CTF category.
-- [TEAMMATE_PROMPT.md](TEAMMATE_PROMPT.md) — Onboarding prompt for teammates sharing this repository.
+| [CHEATSHEET.md](CHEATSHEET.md) | Quick reference playbooks by CTF category. |
 
 ## Running Solvers Locally
 ```powershell
-# Run any Python solver with the workspace venv
 .\.venv\Scripts\python.exe crypto\time_capsule\solve.py
-
-# Build a fixed-format single-.txt bundle for a challenge folder
-.\.venv\Scripts\python.exe scripts\pack_challenge_txt.py <category>\<challenge_slug>
 ```

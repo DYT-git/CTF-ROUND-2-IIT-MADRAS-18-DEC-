@@ -5,11 +5,19 @@ __pycache__/
 *$py.class
 .env
 
-# Chatbot single-file bundles (local convenience only)
+# Local AI prompts, instructions & chatbot bundles (never publish)
+AI_INSTRUCTIONS.md
+TEAMMATE_PROMPT.md
 CHATBOT_BUNDLE.txt
 *_bundle.txt
 
-# Raw challenge attachments & binaries (track tools, solve scripts, and writeups only)
+# Local recon / scratch / token-bearing artifacts
+404_recon.txt
+web/404/solve404*
+web/404/body*.json
+web/404/common.txt
+
+# Raw challenge attachments & binaries (track tools, problems, solve scripts, and writeups only)
 **/attachments/
 *.zip
 *.tar

@@ -1,3 +1,0 @@
-MEMO // Shaastra infra team // PUBLIC
-All teams: the new constant-time crypto library ships tonight. Old
-table-based builds must be deleted by Sunday. Questions -> #infra.

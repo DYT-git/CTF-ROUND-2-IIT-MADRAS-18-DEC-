@@ -1,3 +1,0 @@
-[workspace]
-members = ["engine", "server"]
-resolver = "2"
