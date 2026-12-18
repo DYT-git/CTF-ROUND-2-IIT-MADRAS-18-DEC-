@@ -1,0 +1,36 @@
+# Python environments & caches
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+
+# Chatbot single-file bundles (local convenience only)
+CHATBOT_BUNDLE.txt
+*_bundle.txt
+
+# Raw challenge attachments & binaries (track tools, solve scripts, and writeups only)
+**/attachments/
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.pdf
+*.pcap
+*.pcapng
+*.img
+*.iso
+*.exe
+*.dll
+*.so
+*.elf
+*.bin
+*.dmp
+*.out
