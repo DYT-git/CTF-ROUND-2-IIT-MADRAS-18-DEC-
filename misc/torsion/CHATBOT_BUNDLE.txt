@@ -1,0 +1,224 @@
+================================================================================
+CTF CHALLENGE BUNDLE (FORMAT v1)
+================================================================================
+CHALLENGE_NAME: torsion
+CATEGORY: misc
+SOURCE_FOLDER: c:/Users/pdiba/OneDrive/Desktop/CTF IIT MADRAS/misc/torsion
+TOTAL_FILES: 5
+
+================================================================================
+[SECTION 1] DEDICATED PROBLEM STATEMENT
+================================================================================
+# Torsion
+
+- **Category:** misc
+- **Points:** 492
+- **Target:** Offline Befunge-93 challenge: python3 befunge.py torsion.bf
+- **Flag Format:** Shaastra{...} (case-sensitive)
+- **Attachments:** torsion.zip
+- **Hints:** None
+
+## Description
+
+A flag checker written in Befunge-93, running on an 80x25 torus. The reference interpreter is included.
+
+`python3 befunge.py torsion.bf`, type your guess, press Enter. It says `Correct!` or `Nope`.
+
+Patching it is up to you. It might not like that.
+
+================================================================================
+[SECTION 2] DIRECTORY & FILE TREE
+================================================================================
+torsion/
+  - PROBLEM.md (505 bytes)
+  - attachments/torsion.zip (1930 bytes)
+  - attachments/torsion/README.md (345 bytes)
+  - attachments/torsion/befunge.py (2724 bytes)
+  - attachments/torsion/torsion.bf (1067 bytes)
+
+================================================================================
+[SECTION 3] FILES & ATTACHMENTS
+================================================================================
+
+--- FILE START: attachments/torsion.zip ---
+TYPE: BINARY
+SIZE_BYTES: 1930
+SHA256: c035d9cfe7a7a1afbb3f900c7fcbeeb98d4bebb22463c8769b21704647f926e5
+ENCODING: BASE64
+MAGIC_HEX (first 64 bytes): 50 4b 03 04 14 00 00 00 08 00 1a 05 92 5d 97 f0 d7 ec f8 00 00 00 59 01 00 00 09 00 00 00 52 45 41 44 4d 45 2e 6d 64 45 90 c1 4a 04 31 10 44 ef f9 8a 02 2f 0a bb 71 75 11 f4 22 a8 28 78 52 d0
+STRINGS_PREVIEW (up to 32 items):
+  README.mdE
+  =1>8
+  k*hz
+  QBN[
+  xsnf
+  Lun5p
+  torsion.bf
+  iYTH
+  6On=
+  ,7OS
+  P]`7
+  Ct${
+  ~I-"
+  tK*;C
+  ]Eo_(
+  befunge.py
+  u)b6
+  0D8H{r
+  ,%C{
+  LFVh
+  *,l:
+  }Z&}
+  8LP#L$
+  U7wx
+  !'L2
+  1umJ
+  @{} 
+  x-Hy
+  README.mdPK
+  torsion.bfPK
+  ]Eo_(
+  befunge.pyPK
+CONTENT_BASE64:
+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
+--- FILE END: attachments/torsion.zip ---
+
+--- FILE START: attachments/torsion/README.md ---
+TYPE: TEXT
+SIZE_BYTES: 345
+SHA256: 32e97c0b48e14a4717b5e1306c8985a2cb98b8561716c4b19d13611e61581f9c
+ENCODING: UTF-8
+CONTENT:
+# Torsion  (misc, hard)
+
+A flag checker written in Befunge-93. It runs on an 80x25 torus.
+
+    python3 befunge.py torsion.bf
+    > Shaastra{...}
+
+`befunge.py` is the reference interpreter. Cells hold unbounded integers,
+`~` returns -1 on EOF, and `g`/`p` outside the grid read 0 or do nothing.
+
+Patching it is up to you. It might not like that.
+--- FILE END: attachments/torsion/README.md ---
+
+--- FILE START: attachments/torsion/befunge.py ---
+TYPE: TEXT
+SIZE_BYTES: 2724
+SHA256: 8344af3df8ee21e228c41a380a231f7a06e7bdd038f25da8be9c890d072cf30f
+ENCODING: UTF-8
+CONTENT:
+#!/usr/bin/env python3
+# Reference Befunge-93 interpreter for this challenge.
+# 80x25 torus, cells hold unbounded ints, ~ returns -1 on EOF,
+# g/p out of bounds read 0 / are ignored, / and % truncate toward zero.
+import sys, random
+W, H = 80, 25
+def load(src):
+    g = [[32]*W for _ in range(H)]
+    for y, line in enumerate(src.split('\n')[:H]):
+        for x, c in enumerate(line[:W]): g[y][x] = ord(c)
+    return g
+def run(src, inp, maxsteps=10**8):
+    g = load(src); st = []; x = y = 0; dx, dy = 1, 0; sm = False
+    inp = list(inp.encode()); out = []
+    pop = lambda: st.pop() if st else 0
+    for _ in range(maxsteps):
+        c = g[y][x]
+        if sm:
+            if c == 34: sm = False
+            else: st.append(c)
+        else:
+            ch = chr(c) if 0 <= c < 0x110000 else ' '
+            if ch.isdigit(): st.append(c-48)
+            elif ch == '+': b,a=pop(),pop(); st.append(a+b)
+            elif ch == '-': b,a=pop(),pop(); st.append(a-b)
+            elif ch == '*': b,a=pop(),pop(); st.append(a*b)
+            elif ch == '/': b,a=pop(),pop(); st.append(int(a/b) if b else 0)
+            elif ch == '%': b,a=pop(),pop(); st.append(int(__import__('math').fmod(a,b)) if b else 0)
+            elif ch == '!': st.append(int(pop()==0))
+            elif ch == '`': b,a=pop(),pop(); st.append(int(a>b))
+            elif ch in '><^v?':
+                if ch == '?': ch = random.choice('><^v')
+                dx,dy = {'>':(1,0),'<':(-1,0),'^':(0,-1),'v':(0,1)}[ch]
+            elif ch == '_': dx,dy = ((1,0) if pop()==0 else (-1,0))
+            elif ch == '|': dx,dy = ((0,1) if pop()==0 else (0,-1))
+            elif ch == '"': sm = True
+            elif ch == ':': v=pop(); st += [v,v]
+            elif ch == '\\': b,a=pop(),pop(); st += [b,a]
+            elif ch == '$': pop()
+            elif ch == '.': out.append(str(pop())+' ')
+            elif ch == ',': out.append(chr(pop()%0x110000))
+            elif ch == '#': x,y=(x+dx)%W,(y+dy)%H
+            elif ch == 'g':
+                yy,xx=pop(),pop(); st.append(g[yy][xx] if 0<=xx<W and 0<=yy<H else 0)
+            elif ch == 'p':
+                yy,xx,v=pop(),pop(),pop()
+                if 0<=xx<W and 0<=yy<H: g[yy][xx]=v
+            elif ch == '&':
+                s=''
+                while inp and chr(inp[0]).isspace(): inp.pop(0)
+                while inp and chr(inp[0]).isdigit(): s+=chr(inp.pop(0))
+                st.append(int(s) if s else -1)
+            elif ch == '~': st.append(inp.pop(0) if inp else -1)
+            elif ch == '@': return ''.join(out)
+        x,y=(x+dx)%W,(y+dy)%H
+    raise RuntimeError('step limit')
+if __name__ == '__main__':
+    src = open(sys.argv[1]).read()
+    print(run(src, sys.stdin.readline().rstrip('\n')))
+--- FILE END: attachments/torsion/befunge.py ---
+
+--- FILE START: attachments/torsion/torsion.bf ---
+TYPE: TEXT
+SIZE_BYTES: 1067
+SHA256: 55a13b60710c41b5d3e3f240332dd07833462df6c2a32446840d9aff84be7210
+ENCODING: UTF-8
+CONTENT:
+064p                                         v
+
+ AJMFMOAMLMAEDGNHBACOFPPBKMJCENFJ
+ MMENLGNMMBAAHMIIIGBPBDBMNLHLKDMN
+
+v                                            <
+> ~64g1+1p64g1+64p64g48*-                                 v
+^                                                         _014p35*9*2+24pv
+v                                                                        <
+> 14g48*%64p64g39*4++48*%1+1g44p64g1+48*%1+1g54p24g7*24g64v
+ v45g44*3g1+1g46p42%+8*9*93+g+6+/2:%3g42%+7*98+/*84g41+*3g<
+ >g*+24g+99*5+9*3+9*7+9*1++39*9*8+%34p34g64g1+1p34g9%77*+8v
+ v             -+2*9*72g41p41+1g41p+2*914++7*94*2%2g43p*52<
+ >                                                        v
+^                                                         _~1+!!74p064pv
+v                                                                      <
+> 64g1+1g64g1+2g79*2+-28**64g1+3g79*2+-+-!v
+ v                 -*84g46p46+1g46p47+g47!<
+ >                                        v
+^                                         _74gv
+                                   @,,,,"Nope"_"!tcerroC",,,,,,,,@
+--- FILE END: attachments/torsion/torsion.bf ---
